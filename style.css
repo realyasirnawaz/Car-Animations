@@ -1,0 +1,129 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    overflow: hidden;
+}
+.sky{
+    height: 100vh;
+    width: 100%;
+    background: url(./background.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: absolute;
+
+}
+.trees{
+    height: 100vh;
+    width: 100%;
+     background: url(./trees.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: absolute;
+}
+.track{
+     height: 100vh;
+    width: 800vw;
+     background: url(./track.png);
+    background-repeat: repeat-x;
+    /* background-size: contain; */
+    position: absolute;
+    top: 84vh;
+    animation: TrackMove linear 13s infinite ;
+}
+.car{
+    height:150px;
+    width: 300px;
+    background: url(./car_body.png);
+    background-repeat: no-repeat;
+    background-size: contain;
+    position: absolute;
+    left: 569px;
+    top: 725px;
+    animation:ShakeCar linear 3s infinite ;
+}
+
+
+.WheelRight img {
+    width: 66px;
+    position: relative;
+    left: 31px;
+    top: 27px;
+     animation: WheelRotate linear 1s infinite ;
+}
+
+.WheelLeft img{
+    width: 50px;
+    position: relative;
+    left: 190px;
+    top: -33px;
+     animation: WheelRotate linear 1s infinite ;
+}
+
+
+
+
+
+
+
+
+
+
+/* .WheelRight{
+  height: 61px;
+    width: 67px;
+    background: url(./car_wheel_right.png);
+    background-repeat: no-repeat;
+    background-size: contain;
+    position: relative;
+    left: 34px;
+    top: 30px;
+    animation: WheelRotate linear 16s infinite ;
+} */
+
+/* .WheelLeft{
+      height: 48px;
+    width: 63px;
+    background: url(./car_wheel_left.png);
+    background-repeat: no-repeat;
+    background-size: contain;
+    position: relative;
+    left: 191px;
+    top: -25px;
+    animation: WheelRotate linear 16s infinite ;
+} */
+
+@keyframes WheelRotate{
+    100%{
+        transform: rotate(360deg);
+        
+    }
+}
+
+
+
+
+@keyframes ShakeCar
+{
+    0%{
+        transform: translateY(-5px);
+    }
+    50%{
+        transform: translateY(5px);
+    }
+    100%{
+        transform: translateY(-5px);   
+    }
+}
+
+
+
+@keyframes TrackMove
+{
+    100%{
+        transform: translateX(-500vw);
+    }
+}
+
